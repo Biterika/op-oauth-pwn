@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/Biterika/op-oauth-pwn@main/client2.json","client_name":"x","redirect_uris":["https://example.com/cb",5],"token_endpoint_auth_method":"none","grant_types":["authorization_code"],"response_types":["code"]}
