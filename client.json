@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/Biterika/op-oauth-pwn@main/client.json","client_name":"CIMD pwn","redirect_uris":["https://example.com/cb"],"token_endpoint_auth_method":"none","grant_types":["authorization_code","refresh_token"],"response_types":["code"]}
